@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zarin Tahia Hossain — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">Zarin Tahia Hossain</div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">&#9776;</button>
+      <nav class="nav" id="nav">
+        <button class="nav-btn active" data-tab="about">About Me</button>
+        <button class="nav-btn" data-tab="education">Education</button>
+        <button class="nav-btn" data-tab="experience">Experience</button>
+        <button class="nav-btn" data-tab="projects">Projects</button>
+        <button class="nav-btn" data-tab="research">Research</button>
+        <button class="nav-btn" data-tab="skills">Skills</button>
+        <button class="nav-btn" data-tab="interests">Interests</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- ABOUT ME -->
+    <section class="tab-content active" id="about">
+      <div class="hero">
+        <div class="hero-content">
+          <p class="hero-eyebrow">About Me</p>
+          <h1>Hi, I'm <span class="accent">Zarin Tahia<br>Hossain</span></h1>
+          <div class="roles-bar">
+            <span class="role-pill">ML Researcher</span>
+            <span class="role-pill">AI Engineer</span>
+            <span class="role-pill">Data Scientist</span>
+            <span class="role-pill">Data Analyst</span>
+            <span class="role-pill">Lecturer</span>
+          </div>
+          <p class="bio">
+            MSc graduate in Computer Science with hands-on experience in machine learning research, data analysis,
+            and AI system development. Skilled in building end-to-end ML pipelines and developing real-world AI
+            applications. Passionate about translating machine learning research into practical, reliable products
+            that address real-world problems.
+          </p>
+          <div class="hero-links">
+            <a href="mailto:zarin.hossain@uwo.ca" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <a href="https://github.com/ZarinTahia" class="btn btn-outline" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/zarintahia" class="btn btn-outline" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            <a href="https://scholar.google.ca/citations?user=HevWVL4AAAAJ&hl=en" class="btn btn-outline" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap"></i> Scholar</a>
+          </div>
+          <p class="hero-location"><i class="fa-solid fa-location-dot"></i> Canada</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="tab-content" id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-list">
+
+          <div class="edu-card">
+            <div class="edu-left">
+              <div class="edu-icon">M.Sc</div>
+            </div>
+            <div class="edu-right">
+              <div class="edu-top">
+                <div>
+                  <h3>Master of Science in Computer Science</h3>
+                  <p class="org">University of Western Ontario</p>
+                </div>
+                <span class="badge">Dec 2025 &nbsp;·&nbsp; London, ON, Canada</span>
+              </div>
+              <ul>
+                <li>Research focus: Uncertainty and fairness in missing data imputation for Machine Learning pipelines</li>
+                <li>94% average — Data Management, Unstructured Data, Reading in Data Management, AI/ML Research Methodology</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-left">
+              <div class="edu-icon">B.Sc</div>
+            </div>
+            <div class="edu-right">
+              <div class="edu-top">
+                <div>
+                  <h3>Bachelor of Science in Computer Science &amp; Engineering</h3>
+                  <p class="org">BRAC University</p>
+                </div>
+                <span class="badge">Sep 2021 &nbsp;·&nbsp; Dhaka, Bangladesh</span>
+              </div>
+              <ul>
+                <li>CGPA: <strong>3.92 / 4.0</strong> — Highest Distinction</li>
+                <li>Dean's List of Excellence</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="tab-content" id="experience">
+      <div class="container">
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="tl-header">
+                <div>
+                  <h3>Graduate Teaching Assistant</h3>
+                  <p class="org">University of Western Ontario &mdash; London, ON, Canada</p>
+                </div>
+                <span class="badge">Jan 2024 – Apr 2025</span>
+              </div>
+              <ul>
+                <li>Conducted tutorials and lab sessions for undergrad CS courses, supporting <strong>300+ students</strong> per term</li>
+                <li>Assisted with assignment design, exam preparation, grading, and technical feedback to strengthen students' analytical and problem-solving skills</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="tl-header">
+                <div>
+                  <h3>Lecturer, Department of CSE</h3>
+                  <p class="org">BRAC University &mdash; Dhaka, Bangladesh</p>
+                </div>
+                <span class="badge">Jan 2022 – Sep 2023</span>
+              </div>
+              <ul>
+                <li>Taught undergraduate courses: Algorithms, Data Structures, Artificial Intelligence, and Programming Languages — supporting <strong>500+ students</strong> per term</li>
+                <li>Supervised student ML projects and thesis research involving NLP and GenAI applications</li>
+                <li>Mentored students on building complete ML pipelines: EDA, preprocessing, model development, evaluation, and research documentation</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="tl-header">
+                <div>
+                  <h3>Machine Learning Intern</h3>
+                  <p class="org">Pioneer Alpha &mdash; Dhaka, Bangladesh</p>
+                </div>
+                <span class="badge">Sep 2021 – Jan 2022</span>
+              </div>
+              <ul>
+                <li>Contributed to NLP research project focused on text generation and language modeling using large-scale text datasets</li>
+                <li>Fine-tuned transformer-based models for text generation and classification using Python</li>
+                <li>Built end-to-end ML pipelines: tokenization, normalization, embedding, and model deployment workflows</li>
+                <li>Leveraged <strong>AWS</strong> for data storage, management, and scalable model experimentation</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="tab-content" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+
+          <div class="project-card">
+            <div class="project-top">
+              <h3>Customer Service Chatbot</h3>
+              <a href="https://github.com/ZarinTahia/Customer-Service-ChatBot" class="project-link" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
+            <p class="project-desc">
+              A multi-agent chatbot capable of seamlessly querying both structured (SQLite) and unstructured (Chroma vector DB) data sources, with an interactive Streamlit frontend.
+            </p>
+            <ul class="project-points">
+              <li>Applied RAG exclusively for unstructured data retrieval, improving factual grounding and reducing hallucination risk</li>
+              <li>Orchestrated multi-agent workflows with LangChain — agents managing DB queries, FAQ retrieval, and LLM-based response generation (GROQ)</li>
+              <li>Generated embeddings using HuggingFace models for efficient vector similarity search</li>
+              <li>Engineered backend using MCP for agent coordination and seamless multi-source integration</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">LangChain</span>
+              <span class="tag">RAG</span>
+              <span class="tag">GROQ</span>
+              <span class="tag">HuggingFace</span>
+              <span class="tag">ChromaDB</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">MCP</span>
+              <span class="tag">SQLite</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="tab-content" id="research">
+      <div class="container">
+        <h2 class="section-title">Research &amp; Publications</h2>
+        <div class="research-list">
+
+          <div class="research-card">
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE Big Data 2025</span>
+              <span class="pub-type">MSc Thesis</span>
+            </div>
+            <h3>Beyond Accuracy: An Empirical Study of Uncertainty Estimation in Imputation</h3>
+            <p class="pub-supervisor">Supervisor: Dr. Mostafa Milani &nbsp;|&nbsp; University of Western Ontario</p>
+            <ul>
+              <li>Comprehensive empirical study evaluating uncertainty estimation in missing data imputation across multiple real-world large-scale datasets (including medical data) under MCAR, MAR, and MNAR missingness at varying rates</li>
+              <li>Comparative analysis of statistical, optimal transport, generative (GAN, VAE), and diffusion-based imputation methods</li>
+              <li>Demonstrated limitations of accuracy-only evaluation and the importance of uncertainty calibration metrics for reliable real-world application</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Scikit-learn</span>
+            </div>
+            <a href="https://doi.org/10.48550/arXiv.2511.21607" class="pub-link" target="_blank" rel="noopener">Read on arXiv &rarr;</a>
+          </div>
+
+          <div class="research-card">
+            <div class="pub-meta-row">
+              <span class="pub-venue">IEEE RAAICON 2021</span>
+              <span class="pub-type">BSc Thesis</span>
+            </div>
+            <h3>Automated Online Exam Proctoring System Using Computer Vision and Hybrid ML Classifier</h3>
+            <p class="pub-supervisor">Supervisor: Dr. Mohammad Iqbal Hossain &nbsp;|&nbsp; BRAC University</p>
+            <ul>
+              <li>Collected and processed 30+ recorded online examination sessions to detect anomalous student behavior from multimodal video and audio data</li>
+              <li>Extracted eye gaze and head movement features using OpenCV, and speech features using Librosa</li>
+              <li>Trained hybrid XGBoost + MLP classifier for anomaly detection</li>
+              <li>Designed modular data processing, visualization, and evaluation pipelines for reproducible experimentation</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">OpenCV</span>
+              <span class="tag">XGBoost</span>
+              <span class="tag">MLP</span>
+              <span class="tag">Librosa</span>
+              <span class="tag">Python</span>
+            </div>
+            <a href="https://doi.org/10.1109/RAAICON54709.2021.9929456" class="pub-link" target="_blank" rel="noopener">Read on IEEE &rarr;</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="tab-content" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <div class="skill-icon">&#60;/&#62;</div>
+            <h3>Programming Languages</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">C</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">&#129504;</div>
+            <h3>ML &amp; Deep Learning</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">PyTorch</span>
+              <span class="skill-tag">TensorFlow</span>
+              <span class="skill-tag">Keras</span>
+              <span class="skill-tag">Scikit-learn</span>
+              <span class="skill-tag">OpenCV</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">&#128202;</div>
+            <h3>Data &amp; Databases</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">NumPy</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">Power BI</span>
+              <span class="skill-tag">Excel</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">&#128172;</div>
+            <h3>NLP &amp; GenAI</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">HuggingFace</span>
+              <span class="skill-tag">LangChain</span>
+              <span class="skill-tag">LangGraph</span>
+              <span class="skill-tag">GROQ</span>
+              <span class="skill-tag">OpenAI</span>
+              <span class="skill-tag">FAISS</span>
+              <span class="skill-tag">Chroma</span>
+              <span class="skill-tag">MCP</span>
+              <span class="skill-tag">Streamlit</span>
+              <span class="skill-tag">Prompt Engineering</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">&#9881;</div>
+            <h3>Tools &amp; Systems</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">AWS</span>
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">VSCode</span>
+              <span class="skill-tag">Jupyter</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERESTS -->
+    <section class="tab-content" id="interests">
+      <div class="container">
+        <h2 class="section-title">Interests &amp; Hobbies</h2>
+        <p class="edit-note">&#9997; Personalize this section — replace the placeholders below with your actual hobbies and interests.</p>
+        <div class="interests-grid">
+
+          <div class="interest-card">
+            <div class="interest-icon">&#129302;</div>
+            <h3>AI Research</h3>
+            <p>Exploring uncertainty, fairness, and reliability in real-world machine learning systems</p>
+          </div>
+
+          <div class="interest-card">
+            <div class="interest-icon">&#128218;</div>
+            <h3>Reading</h3>
+            <p>Add your reading interests here &mdash; fiction, non-fiction, research papers, etc.</p>
+          </div>
+
+          <div class="interest-card">
+            <div class="interest-icon">&#9997;</div>
+            <h3>Writing</h3>
+            <p>Add your writing interests here</p>
+          </div>
+
+          <div class="interest-card">
+            <div class="interest-icon">&#127775;</div>
+            <h3>Your Hobby</h3>
+            <p>Add another hobby or interest here</p>
+          </div>
+
+          <div class="interest-card">
+            <div class="interest-icon">&#127760;</div>
+            <h3>Travel</h3>
+            <p>Add your travel interests here</p>
+          </div>
+
+          <div class="interest-card">
+            <div class="interest-icon">&#127932;</div>
+            <h3>Your Hobby</h3>
+            <p>Add another hobby or interest here</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Zarin Tahia Hossain &nbsp;&middot;&nbsp; Built with HTML &amp; CSS</p>
+    <div class="footer-links">
+      <a href="mailto:zarin.hossain@uwo.ca">Email</a>
+      <a href="https://github.com/ZarinTahia" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/zarintahia" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
