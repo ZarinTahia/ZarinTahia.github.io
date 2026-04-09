@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Zarin Tahia Hossain — Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=4" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
@@ -15,13 +15,16 @@
       <div class="logo">Zarin Tahia Hossain</div>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu">&#9776;</button>
       <nav class="nav" id="nav">
-        <button class="nav-btn active" data-tab="about">About Me</button>
-        <button class="nav-btn" data-tab="education">Education</button>
-        <button class="nav-btn" data-tab="experience">Experience</button>
-        <button class="nav-btn" data-tab="projects">Projects</button>
-        <button class="nav-btn" data-tab="research">Research</button>
-        <button class="nav-btn" data-tab="skills">Skills</button>
-        <button class="nav-btn" data-tab="interests">Interests</button>
+        <a class="nav-btn active" href="#about">About Me</a>
+        <a class="nav-btn" href="#education">Education</a>
+        <a class="nav-btn" href="#experience">Experience</a>
+        <a class="nav-btn" href="#projects">Projects</a>
+        <a class="nav-btn" href="#research">Research</a>
+        <a class="nav-btn" href="#certificates">Certificates</a>
+        <a class="nav-btn" href="#awards">Awards</a>
+        <a class="nav-btn" href="#volunteering">Volunteering</a>
+        <a class="nav-btn" href="#skills">Skills</a>
+        <a class="nav-btn" href="#interests">Interests</a>
       </nav>
     </div>
   </header>
@@ -29,26 +32,35 @@
   <main class="main">
 
     <!-- ABOUT ME -->
-    <section class="tab-content active" id="about">
+    <section id="about">
       <div class="hero">
         <div class="hero-content">
           <p class="hero-eyebrow">About Me</p>
           <h1>Hi, I'm <span class="accent">Zarin Tahia<br>Hossain</span></h1>
           <div class="roles-bar">
-            <span class="role-pill">ML Researcher</span>
-            <span class="role-pill">AI Engineer</span>
-            <span class="role-pill">Data Scientist</span>
-            <span class="role-pill">Data Analyst</span>
-            <span class="role-pill">Lecturer</span>
+            <span class="role-item">ML Researcher</span>
+            <span class="role-dot">·</span>
+            <span class="role-item">AI Engineer</span>
+            <span class="role-dot">·</span>
+            <span class="role-item">Data Scientist</span>
+            <span class="role-dot">·</span>
+            <span class="role-item">Data Analyst</span>
+            <span class="role-dot">·</span>
+            <span class="role-item">Lecturer</span>
           </div>
           <p class="bio">
-            MSc graduate in Computer Science with hands-on experience in machine learning research, data analysis,
-            and AI system development. Skilled in building end-to-end ML pipelines and developing real-world AI
-            applications. Passionate about translating machine learning research into practical, reliable products
-            that address real-world problems.
+            I am an MSc graduate in Computer Science from Western University with strong experience in data analysis and machine learning. I have built end-to-end ML pipelines using Python, PyTorch, Scikit-learn, and related tools, focusing on model performance, uncertainty, and fairness.
+
+I have also developed AI-driven applications using Generative AI and large language models, including chatbot systems that work with both structured and unstructured data. Additionally, my experience as a Teaching Assistant and Lecturer has strengthened my communication and problem-solving skills.
           </p>
           <div class="hero-links">
-            <a href="mailto:zarin.hossain@uwo.ca" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="contact-wrap">
+              <button class="btn btn-outline" id="contact-btn"><i class="fa-solid fa-address-card"></i> Contact</button>
+              <div class="contact-dropdown" id="contact-dropdown">
+                <a href="mailto:zarin.hossain@uwo.ca"><i class="fa-solid fa-envelope"></i> zarin.hossain@uwo.ca</a>
+                <a href="tel:+14373295207"><i class="fa-solid fa-phone"></i> (437) 329-5207</a>
+              </div>
+            </div>
             <a href="https://github.com/ZarinTahia" class="btn btn-outline" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
             <a href="https://www.linkedin.com/in/zarintahia" class="btn btn-outline" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
             <a href="https://scholar.google.ca/citations?user=HevWVL4AAAAJ&hl=en" class="btn btn-outline" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap"></i> Scholar</a>
@@ -59,7 +71,7 @@
     </section>
 
     <!-- EDUCATION -->
-    <section class="tab-content" id="education">
+    <section id="education">
       <div class="container">
         <h2 class="section-title">Education</h2>
         <div class="edu-list">
@@ -78,7 +90,9 @@
               </div>
               <ul>
                 <li>Research focus: Uncertainty and fairness in missing data imputation for Machine Learning pipelines</li>
-                <li>94% average — Data Management, Unstructured Data, Reading in Data Management, AI/ML Research Methodology</li>
+                <li>Average Grade: 94%</li>
+                <li>Coursework: Data Management, Unstructured Data, Reading in Data Management, Research Methodology</li>
+                <li>Recipient of Western Graduate Research Scholarship (WGRS)</li>
               </ul>
             </div>
           </div>
@@ -97,7 +111,8 @@
               </div>
               <ul>
                 <li>CGPA: <strong>3.92 / 4.0</strong> — Highest Distinction</li>
-                <li>Dean's List of Excellence</li>
+                <li>Coursework: Algorithms, Data Structures, Database Systems, Operating Systems, Artificial Intelligence, Neural Networks, Software Engineering, Calculus I & II </li>
+                <li>Merit-based scholarship recipient; Dean’s List of Excellence</li>
               </ul>
             </div>
           </div>
@@ -107,7 +122,7 @@
     </section>
 
     <!-- EXPERIENCE -->
-    <section class="tab-content" id="experience">
+    <section id="experience">
       <div class="container">
         <h2 class="section-title">Professional Experience</h2>
         <div class="timeline">
@@ -123,8 +138,12 @@
                 <span class="badge">Jan 2024 – Apr 2025</span>
               </div>
               <ul>
-                <li>Conducted tutorials and lab sessions for undergrad CS courses, supporting <strong>300+ students</strong> per term</li>
-                <li>Assisted with assignment design, exam preparation, grading, and technical feedback to strengthen students' analytical and problem-solving skills</li>
+                <li>Conducted tutorials, lab sessions, and office hours for undergraduate CS courses, supporting <strong>100–300+ students</strong> per term</li>
+                <li>Facilitated courses including <strong>Information Systems and Design and Applied Logic for Computer Science</strong></li>
+                <li>Prepared quizzes, assignments, and contributed to exam design and evaluation</li>
+                <li>Assisted with grading and provided detailed technical feedback to enhance student learning</li>
+                <li>Proctored midterm and final examinations, ensuring academic integrity and smooth exam operations</li>
+                <li>Strengthened students’ analytical and problem-solving skills through hands-on guidance and mentoring</li>
               </ul>
             </div>
           </div>
@@ -134,17 +153,23 @@
             <div class="timeline-card">
               <div class="tl-header">
                 <div>
-                  <h3>Lecturer, Department of CSE</h3>
+                  <h3>Lecturer, Department of Computer Science & Engineering</h3>
                   <p class="org">BRAC University &mdash; Dhaka, Bangladesh</p>
                 </div>
                 <span class="badge">Jan 2022 – Sep 2023</span>
               </div>
               <ul>
-                <li>Taught undergraduate courses: Algorithms, Data Structures, Artificial Intelligence, and Programming Languages — supporting <strong>500+ students</strong> per term</li>
-                <li>Supervised student ML projects and thesis research involving NLP and GenAI applications</li>
-                <li>Mentored students on building complete ML pipelines: EDA, preprocessing, model development, evaluation, and research documentation</li>
+                <li>Taught undergraduate courses including Algorithms, Data Structures, Artificial Intelligence, Programming Languages, Digital Logic Design, and Operating Systems, supporting <strong>500+ students</strong> per term</li>
+                <li>Developed and delivered comprehensive course materials, assignments, and examinations aligned with curriculum standards</li>
+                <li>Supervised undergraduate thesis and ML projects involving <strong>NLP and Generative AI applications</strong></li>
+                <li>Mentored students in building end-to-end ML pipelines, including EDA, preprocessing, modeling, evaluation, and research documentation</li>
+                <li>Utilized tools such as <strong>Power BI, Excel, and MySQL</strong> for data analysis, visualization, and database-related coursework and projects</li>
+                <li>Maintained the university’s Learning Management System by creating and uploading course content and tracking student progress</li>
+                <li>Collaborated with academic administration on course coordination, scheduling, and departmental documentation</li>
+                <li>Upheld academic integrity and ensured compliance with institutional policies and standards</li>
               </ul>
             </div>
+
           </div>
 
           <div class="timeline-item">
@@ -159,9 +184,35 @@
               </div>
               <ul>
                 <li>Contributed to NLP research project focused on text generation and language modeling using large-scale text datasets</li>
-                <li>Fine-tuned transformer-based models for text generation and classification using Python</li>
-                <li>Built end-to-end ML pipelines: tokenization, normalization, embedding, and model deployment workflows</li>
-                <li>Leveraged <strong>AWS</strong> for data storage, management, and scalable model experimentation</li>
+                <li>Fine-tuned transformer-based models for text generation and text classification tasks using Python and deep learning frameworks</li>
+                <li>Built end-to-end machine learning pipelines, including data collection, text preprocessing (tokenization, normalization), feature engineering, embedding generation, model training, and evaluation</li>
+                <li>Worked with sequence models and transformer architectures to improve performance on language understanding and generation tasks</li>
+                <li>Deployed and tested models in experimental environments, ensuring scalability and reproducibility of results</li>
+                <li>Leveraged <strong>AWS</strong> services for data storage, data management, and scalable model training and experimentation</li>
+                <li>Collaborated with cross-functional teams to iterate on model improvements and optimize workflows</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="tl-header">
+                <div>
+                  <h3>Student Tutor, Department of Computer Science & Engineering</h3>
+                  <p class="org">BRAC University &mdash; Dhaka, Bangladesh</p>
+                </div>
+                <span class="badge">Jan 2020 – Sep 2021</span>
+              </div>
+              <ul>
+                <li>Conducted lab sessions and tutorials for undergraduate Computer Science courses, supporting students in both theoretical and hands-on learning</li>
+                <li>Provided one-on-one and small group academic support in programming, data structures, algorithms, and digital logic design</li>
+                <li>Assisted students in debugging code, understanding core concepts, and improving programming practices</li>
+                <li>Guided students in problem-solving strategies, algorithmic thinking, and exam preparation to strengthen conceptual understanding</li>
+                <li>Assisted with grading assignments and quizzes, providing constructive and actionable feedback to support continuous improvement</li>
+                <li>Utilized <strong>Excel</strong> for tracking student performance, organizing grades, and managing course-related data</li>
+                <li>Collaborated with course instructors to address student learning gaps and improve overall course delivery</li>
+                <li>Helped students build a strong foundation in core computer science subjects, contributing to improved academic performance</li>
               </ul>
             </div>
           </div>
@@ -171,7 +222,7 @@
     </section>
 
     <!-- PROJECTS -->
-    <section class="tab-content" id="projects">
+    <section id="projects">
       <div class="container">
         <h2 class="section-title">Projects</h2>
         <div class="projects-grid">
@@ -202,12 +253,183 @@
             </div>
           </div>
 
+
+          <div class="project-card">
+            <div class="project-top">
+              <h3>AI Medical Chatbot (RAG-based)</h3>
+              <a href="https://github.com/ZarinTahia/AI-Medical-Chatbot-with-RAG.git" class="project-link" target="_blank" rel="noopener">
+                GitHub &rarr;
+              </a>
+            </div>
+
+            <p class="project-desc">
+              An AI-powered medical chatbot that leverages Retrieval-Augmented Generation (RAG) to deliver accurate, context-aware responses from medical knowledge sources.
+            </p>
+
+            <ul class="project-points">
+              <li>Developed an end-to-end medical chatbot using Python and Streamlit with an interactive user interface</li>
+              <li>Implemented a RAG pipeline using FAISS vector database for efficient storage and retrieval of medical documents</li>
+              <li>Integrated LangChain, Hugging Face embeddings, and Mistral LLM for robust and context-aware response generation</li>
+              <li>Performed system integration, testing, and debugging to ensure stable and reliable chatbot performance</li>
+            </ul>
+
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">LangChain</span>
+              <span class="tag">FAISS</span>
+              <span class="tag">HuggingFace</span>
+              <span class="tag">Mistral LLM</span>
+              <span class="tag">RAG</span>
+            </div>
+          </div>
+
+
+          <div class="project-card">
+            <div class="project-top">
+              <h3>Sales Dashboard (Power BI & Data Analytics)</h3>
+              <a href="https://github.com/ZarinTahia/Sales-Dashboard.git" class="project-link" target="_blank" rel="noopener">
+                GitHub &rarr;
+              </a>
+            </div>
+
+            <p class="project-desc">
+              A dynamic sales analytics dashboard designed to track business performance by transforming and visualizing large-scale transactional data.
+            </p>
+
+            <ul class="project-points">
+              <li>Built an interactive sales dashboard using Power BI to visualize revenue trends, sales performance, and key business KPIs</li>
+              <li>Aggregated and analyzed large transactional datasets using SQL and Excel to support business insights</li>
+              <li>Performed data cleaning, transformation, and validation to ensure high data quality and consistency</li>
+              <li>Enabled data-driven decision-making by designing intuitive and stakeholder-friendly visual reports</li>
+            </ul>
+
+            <div class="tags">
+              <span class="tag">Power BI</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Excel</span>
+              <span class="tag">Data Analytics</span>
+              <span class="tag">Data Visualization</span>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-top">
+              <h3>Healthcare Decision Support Dashboard</h3>
+              <a href="https://github.com/ZarinTahia/Healthcare-Decision-Support-Dashboard.git" class="project-link" target="_blank" rel="noopener">
+                GitHub &rarr;
+              </a>
+            </div>
+
+            <p class="project-desc">
+              A healthcare analytics dashboard designed to support clinical and operational decision-making by analyzing large-scale patient data and generating actionable insights.
+            </p>
+
+            <ul class="project-points">
+              <li>Designed a decision support system analyzing 50K+ patient records using SQL and Excel for structured insights</li>
+              <li>Performed data cleaning, validation, and transformation to ensure data integrity, confidentiality, and reporting accuracy</li>
+              <li>Developed interactive Power BI dashboards to monitor patient trends, resource utilization, and key healthcare KPIs</li>
+              <li>Improved data-driven decision-making by translating raw clinical data into meaningful visual analytics</li>
+            </ul>
+
+            <div class="tags">
+                <span class="tag">SQL</span>
+                <span class="tag">Excel</span>
+                <span class="tag">Power BI</span>
+                <span class="tag">Data Analytics</span>
+                <span class="tag">Healthcare</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <h3>Uncertainty-Driven Active Imputation System</h3>
+            <a href="https://github.com/ZarinTahia/active_imputer.git" class="project-link" target="_blank" rel="noopener">
+              GitHub &rarr;
+            </a>
+          </div>
+
+          <p class="project-desc">
+            A modular data imputation system designed to intelligently handle missing values in large structured datasets using uncertainty-aware processing pipelines.
+          </p>
+
+          <ul class="project-points">
+          <li>Designed and implemented a system that iteratively selected and refined missing values based on the imputation method’s uncertainty to improve imputation quality under constrained computation for 10%-80% of missing values</li>
+          <li>Evaluated performance across 5 datasets and 3 missingness levels, achieving 10-18% improvement in accuracy compared to random selection while reducing computational cost by ~35%</li>
+          <li>Built modular components for uncertainty estimation, selection logic, and re-imputation, and automated uncertainty-driven workflows to analyze performance under limited query budgets (10%-30% budgets)</li>
+          </ul>
+
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Scikit-learn</span>
+          </div>
+        </div>
+        
+
+        <div class="project-card">
+          <div class="project-top">
+            <h3>Optimal Transport Based Imputation and Fairness Analysis</h3>
+            <a href="https://github.com/ZarinTahia/Imputation_Fairness.git" class="project-link" target="_blank" rel="noopener">
+              GitHub &rarr;
+            </a>
+          </div>
+
+          <p class="project-desc">
+            A research-focused evaluation system analyzing the impact of Optimal Transport-based imputation on model accuracy and fairness under different missing data mechanisms.
+          </p>
+
+          <ul class="project-points">
+            <li>Built an evaluation framework to apply OT-based imputation on real-world datasets and assess its impact on accuracy and fairness</li>
+            <li>Analyzed bias and performance trade-offs across sensitive attributes and different missingness patterns</li>
+            <li>Implemented reusable data processing and standardized evaluation pipelines for consistent fairness and accuracy assessment</li>
+            <li>Enabled comparative analysis of imputation methods under multiple experimental settings</li>
+          </ul>
+
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">PyTorch</span>
+            
+          </div>
+        </div>
+      <div class="project-card">
+        <div class="project-top">
+          <h3>Student CRUD System</h3>
+          <a href="https://github.com/ZarinTahia/student_crud_system.git" class="project-link" target="_blank" rel="noopener">
+            GitHub &rarr;
+          </a>
+        </div>
+
+        <p class="project-desc">
+          A full-stack student management system that implements core CRUD operations with a structured backend and integrated frontend.
+        </p>
+
+        <ul class="project-points">
+          <li>Built a full-stack student management system implementing Create, Read, Update, and Delete operations using Spring Boot and MySQL</li>
+          <li>Applied an MVP style architecture to separate data persistence, business logic, and server-rendered views for better maintainability</li>
+          <li>Integrated frontend and backend components and resolved 20+ data validation and persistence issues during development and testing</li>
+          <li>Performed local testing to ensure reliable system functionality and smooth user experience</li>
+        </ul>
+
+        <div class="tags">
+          <span class="tag">Spring Boot</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">Java</span>
+
         </div>
       </div>
+
+
+
+    </div>
     </section>
 
     <!-- RESEARCH -->
-    <section class="tab-content" id="research">
+    <section id="research">
       <div class="container">
         <h2 class="section-title">Research &amp; Publications</h2>
         <div class="research-list">
@@ -220,9 +442,10 @@
             <h3>Beyond Accuracy: An Empirical Study of Uncertainty Estimation in Imputation</h3>
             <p class="pub-supervisor">Supervisor: Dr. Mostafa Milani &nbsp;|&nbsp; University of Western Ontario</p>
             <ul>
-              <li>Comprehensive empirical study evaluating uncertainty estimation in missing data imputation across multiple real-world large-scale datasets (including medical data) under MCAR, MAR, and MNAR missingness at varying rates</li>
-              <li>Comparative analysis of statistical, optimal transport, generative (GAN, VAE), and diffusion-based imputation methods</li>
-              <li>Demonstrated limitations of accuracy-only evaluation and the importance of uncertainty calibration metrics for reliable real-world application</li>
+            <li>Conducted a comprehensive empirical study evaluating uncertainty estimation in missing data imputation across multiple real-world datasets, missingness mechanisms (MCAR, MAR, MNAR), and varying missing rates</li>
+            <li>Performed systematic comparative analyses of statistical, optimal transport, generative, and diffusion-based imputation methods, examining trade-offs between predictive accuracy, uncertainty calibration, and computational efficiency using Python and PyTorch</li>
+            <li>Developed reproducible data preprocessing and evaluation pipelines using Pandas, NumPy, and Scikit-learn to ensure consistent and transparent experimental analysis</li>
+            <li>Identified limitations of accuracy only evaluation, demonstrating the importance of uncertainty calibration in real-world deployment settings</li>
             </ul>
             <div class="tags">
               <span class="tag">Python</span>
@@ -242,10 +465,9 @@
             <h3>Automated Online Exam Proctoring System Using Computer Vision and Hybrid ML Classifier</h3>
             <p class="pub-supervisor">Supervisor: Dr. Mohammad Iqbal Hossain &nbsp;|&nbsp; BRAC University</p>
             <ul>
-              <li>Collected and processed 30+ recorded online examination sessions to detect anomalous student behavior from multimodal video and audio data</li>
-              <li>Extracted eye gaze and head movement features using OpenCV, and speech features using Librosa</li>
-              <li>Trained hybrid XGBoost + MLP classifier for anomaly detection</li>
-              <li>Designed modular data processing, visualization, and evaluation pipelines for reproducible experimentation</li>
+            <li>Collected and processed 30+ recorded online examination sessions and developed a computer vision based system to detect anomalous student behavior from multimodal video and audio data</li>
+            <li>Extracted behavioral features including eye gaze and head movement using OpenCV, and speech features using Librosa, and trained hybrid machine learning classifiers combining XGBoost and MLP models for anomaly detection</li>
+            <li>Designed modular data processing, visualization, and evaluation pipelines to support reproducible experimentation and structured result analysis</li>
             </ul>
             <div class="tags">
               <span class="tag">OpenCV</span>
@@ -261,8 +483,197 @@
       </div>
     </section>
 
+    <!-- CERTIFICATES -->
+    <section id="certificates">
+      <div class="container">
+        <h2 class="section-title">Certificates</h2>
+        <div class="cert-list">
+
+          <div class="cert-card">
+            <div class="cert-left">
+              <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+            </div>
+            <div class="cert-right">
+              <div class="cert-top">
+                <div>
+                  <h3>Complete Guide to Power BI for Data Analysts</h3>
+                  <p class="org">Microsoft Press and Chris Sorensen</p>
+                </div>
+                <span class="badge">January 2026</span>
+              </div>
+              <a href="https://www.linkedin.com/learning/certificates/57eeb5b3cca71ba2175d2eb47c1aeab55476010f2276bd82efab99e93b812c22" target="_blank" rel="noopener">
+      View Certificate
+    </a>
+            </div>
+          </div>
+       
+          <div class="cert-card">
+          <div class="cert-left">
+            <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+          </div>
+          <div class="cert-right">
+            <div class="cert-top">
+              <div>
+                <h3>CELPIP - Canadian English Language Proficiency Index Program</h3>
+                <p class="org">Paragon Testing Enterprises</p>
+                <p class="org">Speaking: 9 &nbsp;·&nbsp; Writing: 9 &nbsp;·&nbsp; Listening: 10 &nbsp;·&nbsp; Reading: 11</p>
+              </div>
+              <span class="badge">November 2025</span>
+            </div>
+            <a href="https://drive.google.com/file/d/1i9tOQQz74flmuvNChxs7nngPCsKzor-i/view?usp=sharing" target="_blank" rel="noopener">
+              View Certificate
+            </a>
+          </div>
+        </div>
+          
+
+      <div class="cert-card">
+        <div class="cert-left">
+          <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+        </div>
+        <div class="cert-right">
+          <div class="cert-top">
+            <div>
+              <h3>CPR Certification</h3>
+              <p class="org">Canadian Red Cross · No. 106290125</p>
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px;">
+              <span class="badge">July 2025</span>
+              <span class="badge">Expires July 2028</span>
+            </div>
+          </div>
+          <a href="https://drive.google.com/file/d/1c0U4aXj_mBoGwLPvD-67WOnSPoAO1f_7/view?usp=sharing" target="_blank" rel="noopener">
+            View Certificate
+          </a>
+        </div>
+      </div>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- AWARDS -->
+    <section id="awards">
+      <div class="container">
+        <h2 class="section-title">Awards &amp; Honours</h2>
+        <div class="cert-list">
+
+          <div class="cert-card">
+            <div class="cert-left">
+              <div class="cert-icon"><i class="fa-solid fa-medal"></i></div>
+            </div>
+            <div class="cert-right">
+              <div class="cert-top">
+                <div>
+                  <h3>Western Graduate Research Scholarship (WGRS)</h3>
+                  <p class="org">Western University</p>
+                </div>
+                <span class="badge">Jan 2024 – Dec 2025</span>
+              </div>
+              <p class="cert-desc">Awarded to meritorious students to concentrate on their academic work, research, and thesis completion.</p>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-left">
+              <div class="cert-icon"><i class="fa-solid fa-medal"></i></div>
+            </div>
+            <div class="cert-right">
+              <div class="cert-top">
+                <div>
+                  <h3>Merit Based Scholarship</h3>
+                  <p class="org">BRAC University</p>
+                </div>
+                <span class="badge">Jan 2018 – Sep 2021</span>
+              </div>
+              <p class="cert-desc">Awarded for outstanding academic results throughout the undergraduate program.</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-left">
+              <div class="cert-icon"><i class="fa-solid fa-trophy"></i></div>
+            </div>
+            <div class="cert-right">
+              <div class="cert-top">
+                <div>
+                  <h3>Champion – Intra Girls Programming Contest</h3>
+                  <p class="org">BRAC University</p>
+                </div>
+                <span class="badge">Mar 2019</span>
+              </div>
+              <p class="cert-desc">Secured first place in the BRAC University Intra Girls Programming Contest.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- VOLUNTEERING -->
+    <section id="volunteering">
+      <div class="container">
+        <h2 class="section-title">Volunteering</h2>
+        <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3>AI Engineer</h3>
+                <p class="org">Aeternum &mdash; Edmonton, AB, Canada</p>
+              </div>
+              <span class="badge">Feb 2026 – Present</span>
+            </div>
+            <ul>
+              <li>Developing <strong>Memoria</strong>, a smart chatbot designed to preserve and retrieve memories using both structured and unstructured data.</li>
+              <li>Architecting the system using <strong>AWS</strong>, <strong>PostgreSQL</strong>, and a <strong>vector database</strong> for efficient memory storage and retrieval.</li>
+              <li>Building conversational AI pipelines with <strong>LangChain</strong> and <strong>LangGraph</strong> to enable intelligent, context-aware interactions.</li>
+              <li>Integrating <strong>MCP</strong> and <strong>Streamlit</strong> for seamless tool connectivity and an interactive user interface.</li>
+            </ul>
+          </div>
+        </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="tl-header">
+                <div>
+                  <h3>Mentor</h3>
+                  <p class="org">BRACU ACM Student Chapter, BRAC University  &mdash; Dhaka, Bangladesh</p>
+                </div>
+                <span class="badge">Jan 2020 - Apr 2020</span>
+              </div>
+              <ul>
+                <li>Mentored students in competitive programming and guided them through Data Structures and Algorithms.</li>
+                <li>Helped students improve their problem-solving skills on platforms such as <strong>Codeforces</strong>, <strong>HackerRank</strong>, and <strong>LeetCode</strong>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="tl-header">
+                <div>
+                  <h3>Instructor – Programming Skill Bootcamp</h3>
+                  <p class="org">BRAC University &mdash; Dhaka, Bangladesh</p>
+                </div>
+                <span class="badge">Jan 2020</span>
+              </div>
+              <ul>
+                <li>Delivered hands-on instruction in <strong>Data Structures and Algorithms</strong> to bootcamp participants.</li>
+                <li>Guided students to successfully compete on <strong>Codeforces</strong>, <strong>HackerRank</strong>, and <strong>LeetCode</strong>.</li>
+              </ul>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
     <!-- SKILLS -->
-    <section class="tab-content" id="skills">
+    <section id="skills">
       <div class="container">
         <h2 class="section-title">Skills</h2>
         <div class="skills-grid">
@@ -337,52 +748,32 @@
     </section>
 
     <!-- INTERESTS -->
-    <section class="tab-content" id="interests">
-      <div class="container">
-        <h2 class="section-title">Interests &amp; Hobbies</h2>
-        <p class="edit-note">&#9997; Personalize this section — replace the placeholders below with your actual hobbies and interests.</p>
-        <div class="interests-grid">
+    <section id="interests">
+  <div class="container">
+    <h2 class="section-title">Interests &amp; Hobbies</h2>
+    <div class="interests-grid">
 
-          <div class="interest-card">
-            <div class="interest-icon">&#129302;</div>
-            <h3>AI Research</h3>
-            <p>Exploring uncertainty, fairness, and reliability in real-world machine learning systems</p>
-          </div>
-
-          <div class="interest-card">
-            <div class="interest-icon">&#128218;</div>
-            <h3>Reading</h3>
-            <p>Add your reading interests here &mdash; fiction, non-fiction, research papers, etc.</p>
-          </div>
-
-          <div class="interest-card">
-            <div class="interest-icon">&#9997;</div>
-            <h3>Writing</h3>
-            <p>Add your writing interests here</p>
-          </div>
-
-          <div class="interest-card">
-            <div class="interest-icon">&#127775;</div>
-            <h3>Your Hobby</h3>
-            <p>Add another hobby or interest here</p>
-          </div>
-
-          <div class="interest-card">
-            <div class="interest-icon">&#127760;</div>
-            <h3>Travel</h3>
-            <p>Add your travel interests here</p>
-          </div>
-
-          <div class="interest-card">
-            <div class="interest-icon">&#127932;</div>
-            <h3>Your Hobby</h3>
-            <p>Add another hobby or interest here</p>
-          </div>
-
-        </div>
+      <div class="interest-card">
+        <div class="interest-icon">&#127760;</div>
+        <h3>Travelling</h3>
+        <p>Exploring new places, cultures, and experiences around the world.</p>
       </div>
-    </section>
 
+      <div class="interest-card">
+        <div class="interest-icon">&#127916;</div>
+        <h3>Watching Movies</h3>
+        <p>Enjoying a wide range of films across different genres and cultures.</p>
+      </div>
+
+      <div class="interest-card">
+        <div class="interest-icon">&#9822;</div>
+        <h3>Board Games</h3>
+        <p>Playing strategic and social board games with friends and family.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
   </main>
 
   <footer class="footer">

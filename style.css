@@ -74,6 +74,8 @@ body {
   cursor: pointer;
   transition: background .2s, color .2s;
   white-space: nowrap;
+  text-decoration: none;
+  display: inline-block;
 }
 
 .nav-btn:hover { background: var(--tag-bg); color: var(--accent); }
@@ -88,13 +90,10 @@ body {
   color: var(--text);
 }
 
-/* ── Main / Tabs ──────────────────────────────── */
+/* ── Main / Sections ──────────────────────────── */
 .main { min-height: calc(100vh - var(--header-h) - 80px); }
 
-.tab-content { display: none; animation: fadeIn .3s ease; }
-.tab-content.active { display: block; }
-
-@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+section { scroll-margin-top: var(--header-h); }
 
 .container {
   max-width: 900px;
@@ -143,18 +142,21 @@ body {
 .roles-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  align-items: center;
+  gap: 6px;
   margin-bottom: 20px;
 }
 
-.role-pill {
-  background: var(--tag-bg);
+.role-item {
   color: var(--accent);
-  font-size: .8rem;
+  font-size: .95rem;
   font-weight: 600;
-  padding: 5px 14px;
-  border-radius: 20px;
-  border: 1.5px solid rgba(74,144,217,.25);
+}
+
+.role-dot {
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1;
 }
 
 .bio {
@@ -207,6 +209,45 @@ body {
   border: 2px solid var(--accent);
 }
 .btn-outline:hover { background: var(--accent); color: #fff; transform: translateY(-1px); }
+
+/* ── Contact Dropdown ─────────────────────────── */
+.contact-wrap {
+  position: relative;
+}
+
+.contact-wrap button {
+  font-family: inherit;
+}
+
+.contact-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  padding: 8px 0;
+  min-width: 220px;
+  z-index: 50;
+}
+
+.contact-dropdown.open { display: block; }
+
+.contact-dropdown a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  font-size: .88rem;
+  color: var(--text);
+  text-decoration: none;
+  transition: background .15s;
+}
+.contact-dropdown a:hover { background: var(--tag-bg); color: var(--accent); }
+.contact-dropdown a i { color: var(--accent); width: 14px; }
 
 .about-cards {
   display: grid;
@@ -514,6 +555,50 @@ body {
   transition: background .2s, color .2s;
 }
 .skill-tag:hover { background: var(--accent); color: #fff; }
+
+/* ── Certificates ─────────────────────────────── */
+.cert-list { display: flex; flex-direction: column; gap: 20px; }
+
+.cert-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  box-shadow: var(--shadow);
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  transition: box-shadow .2s;
+}
+.cert-card:hover { box-shadow: var(--shadow-md); }
+
+.cert-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4a90d9, #2f72b8);
+  color: #fff;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cert-right { flex: 1; }
+
+.cert-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.cert-top h3 { font-size: 1rem; font-weight: 600; }
+
+.cert-desc { font-size: .88rem; color: var(--muted); }
 
 /* ── Interests ────────────────────────────────── */
 .edit-note {
